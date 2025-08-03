@@ -1,0 +1,73 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+.box{
+   width: 600;
+   height: 600px;
+   margin: 100px; auto;
+   border: 2px solid greenyellow;
+   position: relative;
+
+}
+
+
+.item {
+width: 200px;
+height: 200px;
+background-color: aqua;
+position: absolute;
+left: 0;
+top: 0;
+bottom: 0;
+animation: Pele 4s linear 1s infinite alternate-reverse;
+
+
+}
+
+
+@keyframes Pele {
+0%{
+top: 0;
+left: 0;
+}
+25%{
+top: 0;
+left: 75px;
+}
+50%{
+left: 75px;
+top: 75px;
+}
+75%{
+left: 0;
+top: 75px;
+}
+100%{
+top: 0;
+left: 0;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
